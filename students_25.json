@@ -1,0 +1,177 @@
+[
+  {
+    "firstName": "Alyssa",
+    "middleInitial": "M",
+    "lastName": "Reyes",
+    "program": "BSIT",
+    "yearLevel": 1
+  },
+  {
+    "firstName": "Joshua",
+    "middleInitial": "D",
+    "lastName": "Santos",
+    "program": "BSCS",
+    "yearLevel": 2
+  },
+  {
+    "firstName": "Maria",
+    "middleInitial": "L",
+    "lastName": "Garcia",
+    "program": "BSIS",
+    "yearLevel": 3
+  },
+  {
+    "firstName": "Carlo",
+    "middleInitial": "A",
+    "lastName": "Mendoza",
+    "program": "BSIT",
+    "yearLevel": 2
+  },
+  {
+    "firstName": "Bianca",
+    "middleInitial": "R",
+    "lastName": "Cruz",
+    "program": "BSCS",
+    "yearLevel": 4
+  },
+  {
+    "firstName": "Miguel",
+    "middleInitial": "T",
+    "lastName": "Torres",
+    "program": "BSIS",
+    "yearLevel": 1
+  },
+  {
+    "firstName": "Angela",
+    "middleInitial": "S",
+    "lastName": "Flores",
+    "program": "BSIT",
+    "yearLevel": 3
+  },
+  {
+    "firstName": "Daniel",
+    "middleInitial": "P",
+    "lastName": "Ramos",
+    "program": "BSCS",
+    "yearLevel": 1
+  },
+  {
+    "firstName": "Katrina",
+    "middleInitial": "B",
+    "lastName": "Villanueva",
+    "program": "BSIT",
+    "yearLevel": 2
+  },
+  {
+    "firstName": "Rafael",
+    "middleInitial": "C",
+    "lastName": "Aquino",
+    "program": "BSIS",
+    "yearLevel": 4
+  },
+  {
+    "firstName": "Sophia",
+    "middleInitial": "E",
+    "lastName": "Bautista",
+    "program": "BSCS",
+    "yearLevel": 2
+  },
+  {
+    "firstName": "Jerome",
+    "middleInitial": "G",
+    "lastName": "Castillo",
+    "program": "BSIT",
+    "yearLevel": 4
+  },
+  {
+    "firstName": "Patricia",
+    "middleInitial": "N",
+    "lastName": "Domingo",
+    "program": "BSIS",
+    "yearLevel": 2
+  },
+  {
+    "firstName": "Lance",
+    "middleInitial": "V",
+    "lastName": "Fernandez",
+    "program": "BSIT",
+    "yearLevel": 1
+  },
+  {
+    "firstName": "Nicole",
+    "middleInitial": "H",
+    "lastName": "Gonzales",
+    "program": "BSCS",
+    "yearLevel": 3
+  },
+  {
+    "firstName": "Kenneth",
+    "middleInitial": "J",
+    "lastName": "Herrera",
+    "program": "BSIS",
+    "yearLevel": 3
+  },
+  {
+    "firstName": "Andrea",
+    "middleInitial": "F",
+    "lastName": "Lopez",
+    "program": "BSIT",
+    "yearLevel": 2
+  },
+  {
+    "firstName": "Mark",
+    "middleInitial": "O",
+    "lastName": "Navarro",
+    "program": "BSCS",
+    "yearLevel": 4
+  },
+  {
+    "firstName": "Diane",
+    "middleInitial": "K",
+    "lastName": "Ocampo",
+    "program": "BSIT",
+    "yearLevel": 3
+  },
+  {
+    "firstName": "Vincent",
+    "middleInitial": "Z",
+    "lastName": "Pascual",
+    "program": "BSIS",
+    "yearLevel": 1
+  },
+  {
+    "firstName": "Hannah",
+    "middleInitial": "Y",
+    "lastName": "Quinto",
+    "program": "BSCS",
+    "yearLevel": 1
+  },
+  {
+    "firstName": "Ethan",
+    "middleInitial": "W",
+    "lastName": "Salazar",
+    "program": "BSIT",
+    "yearLevel": 4
+  },
+  {
+    "firstName": "Isabel",
+    "middleInitial": "U",
+    "lastName": "Tan",
+    "program": "BSIS",
+    "yearLevel": 2
+  },
+  {
+    "firstName": "Gabriel",
+    "middleInitial": "I",
+    "lastName": "Uy",
+    "program": "BSCS",
+    "yearLevel": 3
+  },
+  {
+    "firstName": "Camille",
+    "middleInitial": "X",
+    "lastName": "Valdez",
+    "program": "BSIT",
+    "yearLevel": 1
+  }
+]
